@@ -1,10 +1,10 @@
 {
-    "version": "0.2.99",
+    "version": "0.3.2",
     "description": "Open-source native 7-in-1 video desktop client: Douyin, Hongguo short dramas, TikTok, Bilibili, YouTube, Renren and TVBox",
     "homepage": "https://mydouyin.pages.dev/",
     "license": "Apache-2.0",
-    "url": "https://github.com/margbug01/MyDouyin/releases/download/v0.2.99/mydouyin-0.2.99-windows-amd64.tar.gz",
-    "hash": "54c8773150b0266e9259ec9d3b7e952914d72d577235ee6fc58029e12a3e3e87",
+    "url": "https://github.com/margbug01/MyDouyin/releases/download/v0.3.2/mydouyin-0.3.2-windows-amd64.tar.gz",
+    "hash": "d90d0f9559eafd4be922e96c940312855b623865dcad212de19c7986886609f3",
     "shortcuts": [
         [
             "MyDouyin.exe",
