@@ -1,12 +1,12 @@
 {
-    "version": "3.7.150",
+    "version": "3.7.151",
     "description": "A Windows document reader based on SumatraPDF, adding Chinese ebook support, local OCR, PDF page editing, TOC recognition, annotations and read aloud",
     "homepage": "https://github.com/dengxibo/sumatrapdf-plus",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dengxibo/sumatrapdf-plus/releases/download/3.7.150/SumatraPDF-Plus.exe",
-            "hash": "3b29a8afbdd724d7e2b74c23bee9291df245bda167497017eb28f6ed17435f5e"
+            "url": "https://github.com/dengxibo/sumatrapdf-plus/releases/download/3.7.151/SumatraPDF-Plus.exe",
+            "hash": "bdbbefc5e458b6f756c022b4909538368e178b3106ee0099c74def2634e27578"
         }
     },
     "bin": "SumatraPDF-Plus.exe",
