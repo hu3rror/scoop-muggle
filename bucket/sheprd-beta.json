@@ -49,9 +49,9 @@
     ],
     "notes": "Beta channel: prerelease builds. sheprd and sheprd-beta share %APPDATA%\\herdr and the persisted %LOCALAPPDATA%\\herdr\\gpui, so install only one of them at a time",
     "checkver": {
-        "url": "https://api.github.com/repos/sheprd-labs/sheprd/releases?per_page=10",
+        "url": "https://api.github.com/repos/sheprd-labs/sheprd/releases?per_page=20",
         "jsonpath": "$.[?(@.prerelease==true)].tag_name",
-        "regex": "v([\\d.]+)"
+        "regex": "\"v([\\d.]+)\""
     },
     "autoupdate": {
         "architecture": {
