@@ -1,12 +1,12 @@
 {
-    "version": "0.2.1",
+    "version": "0.2.2",
     "description": "A cross-platform terminal for macOS, Windows and Linux",
     "homepage": "https://huacnlee.github.io/nex/",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/huacnlee/nex/releases/download/v0.2.1/nex-windows-x86_64.zip",
-            "hash": "de1c9d28583e3035e78536d833d23b4d5c4c9e4cd7f0fd93132f833f3d48e09f",
+            "url": "https://github.com/huacnlee/nex/releases/download/v0.2.2/nex-windows-x86_64.zip",
+            "hash": "90201ece27b76a77cf9f8c944c4ac3001b0978506502e050adac558dbbf8702e",
             "extract_dir": "Nex",
             "bin": "nexd.exe",
             "shortcuts": [
