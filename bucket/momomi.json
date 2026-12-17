@@ -1,16 +1,16 @@
 {
-    "version": "0.8.42",
+    "version": "0.8.44",
     "description": "A Windows proxy client based on the mihomo kernel, with subscriptions, proxy groups, TUN, live connections and traffic statistics",
     "homepage": "https://github.com/iwvw/Momomi",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/iwvw/Momomi/releases/download/v0.8.42/Momomi-0.8.42-x64-portable.zip",
-            "hash": "b8c90632f586345c57c558011f84deb2e5e54fb3d54e39730632a86995aac857"
+            "url": "https://github.com/iwvw/Momomi/releases/download/v0.8.44/Momomi-0.8.44-x64-portable.zip",
+            "hash": "e7071a013f272c7c5d33108ae392749403aa948f83c51c3635b68141db3cc896"
         },
         "arm64": {
-            "url": "https://github.com/iwvw/Momomi/releases/download/v0.8.42/Momomi-0.8.42-arm64-portable.zip",
-            "hash": "f86937eb77769a3ece945bac15a620fc8b82aabd7bb34799724aaadd7b532a29"
+            "url": "https://github.com/iwvw/Momomi/releases/download/v0.8.44/Momomi-0.8.44-arm64-portable.zip",
+            "hash": "60096339dabd055547cddc1f966f0730d8a161a33f698753f571ed223b8be03a"
         }
     },
     "shortcuts": [
