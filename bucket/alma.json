@@ -1,12 +1,12 @@
 {
-    "version": "0.4.2839",
+    "version": "0.4.2854",
     "description": "GUI client for herdr: Claude Code, Codex and pi agent sessions as clean chats.",
     "homepage": "https://alma.now",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yetone/alma-releases/releases/download/v0.4.2839/alma-0.4.2839-win-x64.exe#/dl.7z",
-            "hash": "sha512:b4e5f84fe84a05681a3889dfb6dd885ef8cce59a087dc8bf1abcacceb6f5e473fd22225b324ea26cd67f45e5b2bd09bba29a79ab0243462fc9bd7e34c55cfff8",
+            "url": "https://github.com/yetone/alma-releases/releases/download/v0.4.2854/alma-0.4.2854-win-x64.exe#/dl.7z",
+            "hash": "sha512:5355c99738ccf194d359a46c8a095db9f0e504705af0476bd7c0b63f3e305c4f82ec3b653caaae4b6aa3651b84ee8e23d9a664b2167bba039b8fd1d4c565a1c1",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\" -Removal",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse"
