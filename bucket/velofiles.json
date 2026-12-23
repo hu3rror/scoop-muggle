@@ -1,12 +1,12 @@
 {
-    "version": "0.5.0",
+    "version": "0.6.0",
     "description": "Fast, lightweight native Windows file explorer with tabs, dual pane, Git overlays, 3D/PDF quick look, archive browsing and a disk usage analyzer",
     "homepage": "https://github.com/shixiaozhong/VeloFiles",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/shixiaozhong/VeloFiles/releases/download/v0.5.0/VeloFiles-0.5.0-windows-x86_64.zip",
-            "hash": "1d317ab372537b84dd33c38478776f6732679c98c430f58ab229d74649a0d6b7",
+            "url": "https://github.com/shixiaozhong/VeloFiles/releases/download/v0.6.0/VeloFiles-0.6.0-windows-x86_64.zip",
+            "hash": "58b16ab00f83ca113af2ac2a4cc8a4003ac0b627b0bf3239f0aede5e3146d9c2",
             "extract_dir": "VeloFiles"
         }
     },
