@@ -1,5 +1,5 @@
 {
-    "version": "0.6.0",
+    "version": "0.6.1",
     "description": "Lightweight Clash desktop client that frees the panel process on window close while the tray and core keep forwarding",
     "homepage": "https://github.com/ershisiqiaomingyue/Clash-Lite",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ershisiqiaomingyue/Clash-Lite/releases/download/v0.6.0/ClashLite-0.6.0-windows-x64.zip",
-            "hash": "ff05bb7611513502bf533ab8dd8ff6bf598cb14312371ea70bd4cc5760868c3f"
+            "url": "https://github.com/ershisiqiaomingyue/Clash-Lite/releases/download/v0.6.1/ClashLite-0.6.1-windows-x64.zip",
+            "hash": "12d55959b894cd73f195d3f4f30dd975629f7d0d309b4b7635db4f5a02d2c931"
         }
     },
     "shortcuts": [
