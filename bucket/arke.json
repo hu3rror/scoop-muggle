@@ -22,6 +22,7 @@
     ],
     "notes": "Run `arke --uninstall` before `scoop uninstall arke` to remove its Explorer integration and saved passwords.",
     "persist_external": "$env:AppData\\Arke",
+    "pre_install": "Stop-Process -Name 'arke' -Force -ErrorAction SilentlyContinue",
     "post_install": [
         "$helper = (Resolve-Path \"$bucketsdir/*/scripts/persist-external.ps1\" -ErrorAction SilentlyContinue | Select-Object -First 1).Path",
         "if (!$helper) { throw 'persist_external: persist-external.ps1 not found under scripts/ in any bucket' }",
@@ -29,6 +30,7 @@
         "Invoke-PersistExternalInstall"
     ],
     "pre_uninstall": [
+        "Stop-Process -Name 'arke' -Force -ErrorAction SilentlyContinue",
         "$helper = (Resolve-Path \"$bucketsdir/*/scripts/persist-external.ps1\" -ErrorAction SilentlyContinue | Select-Object -First 1).Path",
         "if (!$helper) { throw 'persist_external: persist-external.ps1 not found under scripts/ in any bucket' }",
         ". $helper",
