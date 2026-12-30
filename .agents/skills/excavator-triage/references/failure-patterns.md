@@ -1,6 +1,6 @@
 # Failure patterns
 
-Log lines come from `ScoopInstaller/GithubActions`; strip the `<step>\t<timestamp>Z ` prefix before matching.
+Log lines come from `ScoopInstaller/GithubActions`; strip the `<step>\t<timestamp>Z` prefix before matching.
 
 ## Signatures
 
@@ -9,7 +9,7 @@ Log lines come from `ScoopInstaller/GithubActions`; strip the `<step>\t<timestam
 | `ERROR Could not update <app>, hash for <asset> failed!` | checkver found a version; autoupdate could not obtain hash or asset | read the preceding lines: tag 404 or asset URL 404? | auto-fix when the release exists |
 | `Could not find hash in <url>` | hash source URL or format changed | probe the hash URL; check release API digest, `.sha256`, `latest.yml` | auto-fix |
 | `URL <url> is not valid` with `(404) Not Found` | tag prefix added/removed (`v`), tag suffix (`-fix`), renamed asset, deleted repo | `gh api repos/<owner>/<repo>/releases` | auto-fix, or escalate if repo/release is gone |
-| version line like `<app>: 0.6.1- (scoop version is 0.6.1)` | default `github` checkver regex `(?:v|V)?([\d.-]+)` truncates tags with letter suffixes | read the actual tag name | auto-fix: explicit `url` to `releases/latest` + `jsonpath: $.tag_name` + `regex` that captures the suffix |
+| version line like `<app>: 0.6.1- (scoop version is 0.6.1)` | default `github` checkver regex `(?:v\|V)?([\d.-]+)` truncates tags with letter suffixes | read the actual tag name | auto-fix: explicit `url` to `releases/latest` + `jsonpath: $.tag_name` + `regex` that captures the suffix |
 | `connection attempt failed` / `did not properly respond` | external host unreachable or timeout | `curl.exe -sL -o NUL -w "%{http_code}\n" <url>` | ignore when the re-probe responds; escalate if it repeats |
 | `URL .../releases/latest is not valid` (404) | repo deleted or renamed, no releases | open repo URL status | escalate: deprecate or drop? |
 
