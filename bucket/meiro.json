@@ -1,10 +1,10 @@
 {
-    "version": "0.9.12",
+    "version": "0.9.13",
     "description": "A lightweight desktop music player for YouTube Music",
     "homepage": "https://meiro.elianiva.com",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/elianiva/meiro/releases/download/desktop-v0.9.12/Meiro-0.9.12-windows-amd64-portable.zip",
-    "hash": "c61b5031d411ce673922cd1bdd5a36d9023e05f4cbb3e555f2f2a564fb05ff3c",
+    "url": "https://github.com/elianiva/meiro/releases/download/desktop-v0.9.13/Meiro-0.9.13-windows-amd64-portable.zip",
+    "hash": "9da0a3edf3a7a27659fccbb6ffa91e84cc37e7594e5aaa4a5bfbf01817e437ef",
     "extract_dir": "Meiro",
     "bin": "Meiro.exe",
     "shortcuts": [
